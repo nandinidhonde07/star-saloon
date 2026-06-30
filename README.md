@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Star Saloon
 
 AI Powered Smart Salon Management System — a cloud-based platform for salon owners to manage appointments, billing, inventory, and analytics, with future AI voice and CCTV capabilities.
@@ -102,3 +103,6 @@ Demo data (services, barbers, inventory) is seeded automatically on first startu
 | `POST /api/payments` | Record payment |
 
 Full interactive docs at `/docs` when the backend is running.
+=======
+# star-saloon
+>>>>>>> c45d419b30d9bdc28c1b2c75b0ab5314e09099bd
